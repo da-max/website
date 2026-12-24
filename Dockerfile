@@ -2,7 +2,7 @@
 FROM node:26 AS base
 WORKDIR /usr/src/app
 
-RUN npm install -g --force corepack && corepack enable pnpm
+RUN npm install -g pnpm@latest
 
 FROM base AS install
 
