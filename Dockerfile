@@ -1,5 +1,5 @@
 # SEE : https://bun.sh/guides/ecosystem/docker
-FROM node:26 AS base
+FROM node:26@sha256:92161bd46fb90ae229ff170d73c37f231bb152f52d2264b72b8ac5d00c760f21 AS base
 WORKDIR /usr/src/app
 
 RUN npm install -g pnpm@latest

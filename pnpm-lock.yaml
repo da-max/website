@@ -237,10 +237,10 @@ importers:
         specifier: 0.8.1
         version: 0.8.1(prettier@3.9.10)
       typescript:
-        specifier: ^7.0.2
+        specifier: 7.0.2
         version: 7.0.2
       vue-tsc:
-        specifier: ^3.3.14
+        specifier: 3.3.14
         version: 3.3.14(typescript@7.0.2)
 
 packages:
