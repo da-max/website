@@ -9,33 +9,33 @@
         "postinstall": "nuxt prepare"
     },
     "devDependencies": {
-        "@nuxt/devtools": "4.0.0",
-        "@nuxt/icon": "2.6.2",
-        "prettier": "3.9.10",
+        "@nuxt/devtools": "4.4.0",
+        "@nuxt/icon": "2.6.5",
+        "prettier": "3.10.3",
         "prettier-plugin-tailwindcss": "0.8.1",
-        "typescript": "7.0.2",
-        "vue-tsc": "3.3.14"
+        "typescript": "7.1.2",
+        "vue-tsc": "3.4.4"
     },
     "dependencies": {
-        "@iconify-json/lucide": "1.2.149",
-        "@iconify-json/simple-icons": "1.2.101",
+        "@iconify-json/lucide": "1.2.169",
+        "@iconify-json/simple-icons": "1.2.107",
         "@nuxt/content": "^3.16.2",
-        "@nuxt/fonts": "1.2.0",
-        "@nuxt/image": "2.2.0",
-        "@nuxt/ui": "4.12.0",
+        "@nuxt/fonts": "1.2.2",
+        "@nuxt/image": "2.2.1",
+        "@nuxt/ui": "4.13.3",
         "@nuxtjs/fontaine": "^0.5.0",
         "@nuxtjs/google-fonts": "3.2.0",
-        "@nuxtjs/mdc": "0.23.2",
-        "@nuxtjs/sitemap": "9.1.0",
+        "@nuxtjs/mdc": "0.23.7",
+        "@nuxtjs/sitemap": "9.4.1",
         "@tailwindcss/typography": "^0.5.20",
-        "@vueuse/nuxt": "15.0.0",
+        "@vueuse/nuxt": "15.1.0",
         "better-sqlite3": "^13.0.3",
         "bindings": "1.5.0",
-        "nuxt": "4.6.3",
+        "nuxt": "4.7.1",
         "sharp": "^0.35.5",
         "tailwindcss": "^4.3.3",
         "vue-use-fixed-header": "^2.0.3",
         "zod": "^4.6.7"
     },
-    "packageManager": "pnpm@12.16.1"
+    "packageManager": "pnpm@12.31.0"
 }
