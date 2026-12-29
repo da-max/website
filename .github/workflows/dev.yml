@@ -24,7 +24,7 @@ jobs:
       - uses: actions/checkout@v4
 
       - name: Set release version
-        run: echo "RELEASE_VERSION=latest" >> $GITHUB_ENV
+        run: echo "RELEASE_VERSION=${{ github.sha }}" >> $GITHUB_ENV
 
       - name: Login to GHCR
         uses: docker/login-action@v3
@@ -55,7 +55,7 @@ jobs:
 
     steps:
       - name: Set release version
-        run: echo "RELEASE_VERSION=latest" >> $GITHUB_ENV
+        run: echo "RELEASE_VERSION=${{ github.sha }}" >> $GITHUB_ENV
 
       - name: Login to GHCR
         uses: docker/login-action@v3
@@ -71,3 +71,24 @@ jobs:
             --tag ghcr.io/${{ github.repository }}:latest \
             ghcr.io/${{ github.repository }}:${{ env.RELEASE_VERSION }}-amd64 \
             ghcr.io/${{ github.repository }}:${{ env.RELEASE_VERSION }}-arm64
+
+  deploy:
+    needs: manifest
+    runs-on: ubuntu-latest
+    permissions: {}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          repository: ${{ github.repository_owner }}/gitops
+          token: ${{ secrets.GITOPS_PUSH_TOKEN }}
+      - name: Update image tag
+        working-directory: apps/website/overlays/dev
+        run: |
+          kustomize edit set image "$IMAGE=$IMAGE:$RELEASE_VERSION"
+          git config user.name github-actions
+          git config user.email github-actions@users.noreply.github.com
+          git add kustomization.yaml
+          git diff --cached --quiet && exit 0
+          git commit -m "deploy(dev): ${{ github.event.repository.name }} $RELEASE_VERSION"
+          git pull --rebase
+          git push
