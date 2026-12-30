@@ -5,3 +5,6 @@ allowBuilds:
   esbuild: true
   sharp: true
   vue-demi: true
+permissions:
+  '@nuxtjs/sitemap':
+    skills: false
