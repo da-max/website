@@ -17,8 +17,8 @@
         "vue-tsc": "3.4.5"
     },
     "dependencies": {
-        "@iconify-json/lucide": "1.2.169",
-        "@iconify-json/simple-icons": "1.2.107",
+        "@iconify-json/lucide": "1.2.170",
+        "@iconify-json/simple-icons": "1.2.108",
         "@nuxt/content": "^3.16.2",
         "@nuxt/fonts": "1.2.2",
         "@nuxt/image": "2.2.1",
